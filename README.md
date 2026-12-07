@@ -57,7 +57,7 @@ kaal@workstation:~$ ./init_session.sh --target=portfolio
 
 | Category | Tools & Technologies |
 | :--- | :--- |
-| **Current Focus** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) ![Microservices](https://img.shields.io/badge/Microservices-0089D6?style=flat-square) |
+| **Current Focus** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) ![Micronaut](https://img.shields.io/badge/Micronaut-000000?style=flat-square&logo=micronaut&logoColor=white) ![Microservices](https://img.shields.io/badge/Microservices-0089D6?style=flat-square) ![AI / LLM](https://img.shields.io/badge/AI_%26_LLM-8A2BE2?style=flat-square) |
 | **Web & API** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square) |
 | **Tools & OS** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 | **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) |
@@ -66,12 +66,30 @@ kaal@workstation:~$ ./init_session.sh --target=portfolio
 
 | Platform | Link |
 | :--- | :--- |
-| **Website** | [Portfolio](https://kaal581993.github.io/) |
+| **Website** | [Portfolio](https://portfolio-viral-prajapati.netlify.app/) |
 | **GitHub** | [@Kaal581993](https://github.com/Kaal581993/) |
 
-### 🔥 GitHub Stats
+### 📊 GitHub Stats and Activity
 
 <p align="center">
-  <img src="https://YOUR-VERCEL-DOMAIN.vercel.app/api?username=Kaal581993&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://YOUR-VERCEL-DOMAIN.vercel.app/api/top-langs/?username=Kaal581993&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Kaal581993&show_icons=true&theme=tokyonight&hide_border=false&bg_color=0D1117&title_color=00BFA5&icon_color=00BFA5&text_color=C9D1D9" alt="GitHub Stats" height="175" />
+  <img src="https://streak-stats.demolab.com?user=Kaal581993&theme=tokyonight&hide_border=true&background=0D1117&ring=00BFA5&fire=00BFA5&currStreakNum=00BFA5&sideNums=00BFA5&currStreakLabel=00BFA5&sideLabels=00BFA5&dates=8B949E" alt="GitHub Streak" height="175" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaal581993&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=00BFA5&text_color=C9D1D9" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kaal581993&theme=rouge&bg_color=FFC0CB&color=6A1B9A&line=7B1FA2&point=4A148C&area=true&hide_border=true" alt="Viral's Contribution Graph" />
+</p>
+
+### 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kaal581993/Kaal581993/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kaal581993/Kaal581993/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/Kaal581993/Kaal581993/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </p>
