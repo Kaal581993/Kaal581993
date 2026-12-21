@@ -107,3 +107,10 @@ kaal@workstation:~$ ./init_session.sh --target=portfolio
 | :--- | :---: | :---: |
 | **[companay-doc-production-rag](https://github.com/Kaal581993/companay-doc-production-rag)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.companay-doc-production-rag&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/companay-doc-production-rag?style=flat-square&color=00BFA5&labelColor=0D1117) |
 | **[KAAL-FILE-EXPLORER](https://github.com/Kaal581993/KAAL-FILE-EXPLORER)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.KAAL-FILE-EXPLORER&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/KAAL-FILE-EXPLORER?style=flat-square&color=00BFA5&labelColor=0D1117) |
+
+
+<script defer src="https://cloud.umami.is/script.js" data-website-id="YOUR-WEBSITE-ID"></script>
+
+<a href="https://portfolio-viral-prajapati.netlify.app/?utm_source=github&utm_medium=readme&utm_campaign=profile">
+  <img src="https://img.shields.io/badge/Launch%20Interactive%20Terminal-portfolio--viral--prajapati.netlify.app-000000?style=for-the-badge&logo=gnubash&logoColor=00FF66" alt="Live Terminal Portfolio" />
+</a>
