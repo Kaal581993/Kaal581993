@@ -93,3 +93,17 @@ kaal@workstation:~$ ./init_session.sh --target=portfolio
     <img alt="github-snake" src="https://raw.githubusercontent.com/Kaal581993/Kaal581993/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </p>
+### 👥 Recent Supporters
+
+<!-- SUPPORTERS_START -->
+<!-- SUPPORTERS_END -->
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Kaal581993&label=PROFILE+VIEWS&color=00BFA5&style=for-the-badge" alt="Kaal581993 profile views" />
+</p>
+
+
+| Repository | Views | Stars |
+| :--- | :---: | :---: |
+| **[companay-doc-production-rag](https://github.com/Kaal581993/companay-doc-production-rag)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.companay-doc-production-rag&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/companay-doc-production-rag?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[KAAL-FILE-EXPLORER](https://github.com/Kaal581993/KAAL-FILE-EXPLORER)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.KAAL-FILE-EXPLORER&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/KAAL-FILE-EXPLORER?style=flat-square&color=00BFA5&labelColor=0D1117) |
