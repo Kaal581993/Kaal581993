@@ -81,7 +81,30 @@ kaal@workstation:~$ ./init_session.sh --target=portfolio
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kaal581993&theme=rouge&bg_color=FFC0CB&color=6A1B9A&line=7B1FA2&point=4A148C&area=true&hide_border=true" alt="Viral's Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kaal581993&theme=rogue&bg_color=FFC0CB&color=6A1B9A&line=7B1FA2&point=4A148C&area=true&hide_border=true" alt="Viral's Contribution Graph" />
+</p>
+
+### 📈 Lowlighter Metrics
+
+<p align="center">
+  <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./metrics.plugin.isocalendar.fullyear.svg" alt="Full-year contribution calendar" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./metrics.plugin.languages.svg" alt="Language activity" width="100%" />
+</p>
+
+### 🎮 Animated Contribution Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./github-contribution-animation-dark.svg" />
+    <img alt="Contribution Animation" src="./github-contribution-animation.svg" />
+  </picture>
 </p>
 
 ### 🐍 Contribution Snake
