@@ -81,7 +81,7 @@ kaal@workstation:~$ ./init_session.sh --target=portfolio
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kaal581993&theme=rogue&bg_color=FFC0CB&color=6A1B9A&line=7B1FA2&point=4A148C&area=true&hide_border=true" alt="Viral's Contribution Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Kaal581993&theme=rogue&bg_color=FFC0CB&color=6A1B9A&line=7B1FA2&point=4A148C&area=true&hide_border=true" alt="Viral's Contribution Graph" />
 </p>
 
 ### 📈 Lowlighter Metrics
@@ -116,6 +116,7 @@ kaal@workstation:~$ ./init_session.sh --target=portfolio
     <img alt="github-snake" src="https://raw.githubusercontent.com/Kaal581993/Kaal581993/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </p>
+
 ### 👥 Recent Supporters
 
 <!-- SUPPORTERS_START -->
@@ -128,7 +129,7 @@ kaal@workstation:~$ ./init_session.sh --target=portfolio
 
 | Repository | Views | Stars |
 | :--- | :---: | :---: |
-| **[companay-doc-production-rag](https://github.com/Kaal581993/companay-doc-production-rag)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.companay-doc-production-rag&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/companay-doc-production-rag?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[Production-RAG-Q-A-over-Company-Documents](https://github.com/Kaal581993/Production-RAG-Q-A-over-Company-Documents)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.Production-RAG-Q-A-over-Company-Documents&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/Production-RAG-Q-A-over-Company-Documents?style=flat-square&color=00BFA5&labelColor=0D1117) |
 | **[KAAL-FILE-EXPLORER](https://github.com/Kaal581993/KAAL-FILE-EXPLORER)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.KAAL-FILE-EXPLORER&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/KAAL-FILE-EXPLORER?style=flat-square&color=00BFA5&labelColor=0D1117) |
 
 

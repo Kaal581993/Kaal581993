@@ -34,6 +34,21 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
+      - name: Discover public repositories for language metrics
+        id: discover-repos
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: |
+          if [ -n "$METRICS_TOKEN" ]; then
+            echo "use_indepth=false" >> "$GITHUB_OUTPUT"
+            echo "repos=" >> "$GITHUB_OUTPUT"
+          else
+            REPOS=$(gh api "users/Kaal581993/repos?per_page=30&sort=pushed&type=owner" --jq '[.[] | select(.fork == false and .name != "Kaal581993" and .language != null and .name != "homebrew-tap") | .html_url] | .[:8] | join(",")')
+            echo "use_indepth=true" >> "$GITHUB_OUTPUT"
+            echo "repos=$REPOS" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Generate language activity
         uses: lowlighter/metrics@latest
         with:
@@ -41,7 +56,12 @@ jobs:
           user: Kaal581993
           filename: metrics.plugin.languages.svg
           base: ""
+          commits_authoring: Kaal581993, Viral Prajapati, viral.prajapati.1993@gmail.com, viral.prajapati.nmims@gmail.com
           plugin_languages: yes
+          plugin_languages_indepth: ${{ steps.discover-repos.outputs.use_indepth }}
+          plugin_languages_indepth_custom: ${{ steps.discover-repos.outputs.repos }}
+          plugin_languages_analysis_timeout: 5
+          plugin_languages_analysis_timeout_repositories: 1
           plugin_languages_ignored: >-
             html, css, tex, less, dockerfile, makefile, qmake, lex, cmake, shell,
             gnuplot
