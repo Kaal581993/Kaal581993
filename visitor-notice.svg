@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 425" width="100%" role="img" aria-label="Security and Compliance Notice">
+  <style>
+    svg { font-size: 16px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .title { font-size: 1.5em; font-weight: 700; fill: #00BFA5; letter-spacing: 0.04em; }
+    .body { font-size: 2em; font-weight: 600; fill: #E6EDF3; }
+  </style>
+  <rect x="2" y="2" width="1196" height="421" rx="12" fill="#0D1117" stroke="#00BFA5" stroke-width="2" />
+  <rect x="2" y="2" width="10" height="421" rx="4" fill="#00BFA5" />
+  <text x="36" y="46" class="title">SECURITY &amp; COMPLIANCE NOTICE</text>
+  <text x="36" y="96" class="body">
+    <tspan x="36" dy="0">Reviewer GitHub profile details submitted via the Reviewer</tspan>
+    <tspan x="36" dy="42">Access Gate are recorded and shared with the Owner for</tspan>
+    <tspan x="36" dy="42">security and compliance purposes. Any malicious activity will</tspan>
+    <tspan x="36" dy="42">be reported and investigated immediately. Please do not</tspan>
+    <tspan x="36" dy="42">misuse the repositories for any malicious activity or illegal</tspan>
+    <tspan x="36" dy="42">actions that may violate the repository&#39;s terms of service,</tspan>
+    <tspan x="36" dy="42">Cyber Crime laws, or community guidelines. Violating</tspan>
+    <tspan x="36" dy="42">these guidelines may result in legal consequences.</tspan>
+  </text>
+</svg>

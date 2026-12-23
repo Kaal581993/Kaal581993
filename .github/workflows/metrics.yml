@@ -67,3 +67,5 @@ jobs:
             gnuplot
           plugin_languages_limit: 8
           plugin_languages_details: percentage
+          extras_css: |
+            .field.language > .field { font-size: 0.75em !important; }

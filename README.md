@@ -52,6 +52,16 @@ kaal@workstation:~$ ./init_session.sh --target=portfolio
  - ⚡ Fun fact: ... I AM BATMAN!
 ```
 
+<p align="center">
+  <img src="./visitor-notice.svg" alt="Security and Compliance Notice: Reviewer GitHub profile details submitted via the Reviewer Access Gate are recorded and shared with the Owner for security and compliance purposes. Please do not misuse the repositories." width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://portfolio-viral-prajapati.netlify.app/review">
+    <img src="https://img.shields.io/badge/Reviewer_Access_Gate-Sign_In_With_GitHub-00BFA5?style=for-the-badge&logo=github&logoColor=0D1117&labelColor=0D1117" alt="Reviewer Access Gate - Sign in with GitHub" />
+  </a>
+</p>
+
 
 ### 🛠️ My Tech Stack
 
@@ -127,10 +137,30 @@ kaal@workstation:~$ ./init_session.sh --target=portfolio
 </p>
 
 
+<!-- TOP_REPOS_START -->
 | Repository | Views | Stars |
 | :--- | :---: | :---: |
-| **[Production-RAG-Q-A-over-Company-Documents](https://github.com/Kaal581993/Production-RAG-Q-A-over-Company-Documents)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.Production-RAG-Q-A-over-Company-Documents&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/Production-RAG-Q-A-over-Company-Documents?style=flat-square&color=00BFA5&labelColor=0D1117) |
 | **[KAAL-FILE-EXPLORER](https://github.com/Kaal581993/KAAL-FILE-EXPLORER)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.KAAL-FILE-EXPLORER&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/KAAL-FILE-EXPLORER?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[Agentic-Profile-Matching-using-Spring](https://github.com/Kaal581993/Agentic-Profile-Matching-using-Spring)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.Agentic-Profile-Matching-using-Spring&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/Agentic-Profile-Matching-using-Spring?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[Production-RAG-Q-A-over-Company-Documents](https://github.com/Kaal581993/Production-RAG-Q-A-over-Company-Documents)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.Production-RAG-Q-A-over-Company-Documents&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/Production-RAG-Q-A-over-Company-Documents?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[Universal-Markdown-File-Editor](https://github.com/Kaal581993/Universal-Markdown-File-Editor)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.Universal-Markdown-File-Editor&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/Universal-Markdown-File-Editor?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[KAALCLAMAV](https://github.com/Kaal581993/KAALCLAMAV)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.KAALCLAMAV&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/KAALCLAMAV?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[all-distro-fan-controller](https://github.com/Kaal581993/all-distro-fan-controller)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.all-distro-fan-controller&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/all-distro-fan-controller?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[Storage-Lens](https://github.com/Kaal581993/Storage-Lens)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.Storage-Lens&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/Storage-Lens?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[JASLM_Beta](https://github.com/Kaal581993/JASLM_Beta)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.JASLM_Beta&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/JASLM_Beta?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[Prgramming-Problems-In-Java](https://github.com/Kaal581993/Prgramming-Problems-In-Java)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.Prgramming-Problems-In-Java&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/Prgramming-Problems-In-Java?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[ProductManagementApp](https://github.com/Kaal581993/ProductManagementApp)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.ProductManagementApp&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/ProductManagementApp?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[DYNAMIC_FORMS_APPLICATION](https://github.com/Kaal581993/DYNAMIC_FORMS_APPLICATION)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.DYNAMIC_FORMS_APPLICATION&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/DYNAMIC_FORMS_APPLICATION?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[ECOMAPI_BETA_2_0](https://github.com/Kaal581993/ECOMAPI_BETA_2_0)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.ECOMAPI_BETA_2_0&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/ECOMAPI_BETA_2_0?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[ECOMAPI](https://github.com/Kaal581993/ECOMAPI)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.ECOMAPI&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/ECOMAPI?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[loginAPI-backend](https://github.com/Kaal581993/loginAPI-backend)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.loginAPI-backend&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/loginAPI-backend?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[cpu-scheduler-simulator](https://github.com/Kaal581993/cpu-scheduler-simulator)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.cpu-scheduler-simulator&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/cpu-scheduler-simulator?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[Archcraft-Linux-Shellscripts](https://github.com/Kaal581993/Archcraft-Linux-Shellscripts)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.Archcraft-Linux-Shellscripts&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/Archcraft-Linux-Shellscripts?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[Linux-Development](https://github.com/Kaal581993/Linux-Development)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.Linux-Development&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/Linux-Development?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[arch-repo](https://github.com/Kaal581993/arch-repo)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.arch-repo&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/arch-repo?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[scoop-bucket](https://github.com/Kaal581993/scoop-bucket)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.scoop-bucket&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/scoop-bucket?style=flat-square&color=00BFA5&labelColor=0D1117) |
+| **[homebrew-tap](https://github.com/Kaal581993/homebrew-tap)** | ![Views](https://visitor-badge.laobi.icu/badge?page_id=Kaal581993.homebrew-tap&left_color=0D1117&right_color=00BFA5) | ![Stars](https://img.shields.io/github/stars/Kaal581993/homebrew-tap?style=flat-square&color=00BFA5&labelColor=0D1117) |
+<!-- TOP_REPOS_END -->
 
 
 

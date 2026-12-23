@@ -2,7 +2,7 @@ name: Update Profile Stats & Snake
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "15 */12 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -29,3 +29,29 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  update-top-repos:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update top public repositories table
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+          TOP_REPOS_LIMIT: "20"
+        run: python3 .github/scripts/update_top_repos.py
+
+      - name: Commit updated README
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update top public repositories [skip ci]"
+          file_pattern: "README.md"
