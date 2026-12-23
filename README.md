@@ -81,7 +81,7 @@ kaal@workstation:~$ ./init_session.sh --target=portfolio
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Kaal581993&theme=rogue&bg_color=FFC0CB&color=6A1B9A&line=7B1FA2&point=4A148C&area=true&hide_border=true" alt="Viral's Contribution Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Kaal581993&theme=tokyo-night&bg_color=0D1117&color=00BFA5&line=00BFA5&point=C9D1D9&area=true&hide_border=true" alt="Viral's Contribution Graph" />
 </p>
 
 ### 📈 Lowlighter Metrics
