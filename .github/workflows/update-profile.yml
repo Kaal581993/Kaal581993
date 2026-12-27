@@ -37,6 +37,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -55,3 +57,39 @@ jobs:
         with:
           commit_message: "chore: update top public repositories [skip ci]"
           file_pattern: "README.md"
+
+  generate-stats:
+    needs: update-top-repos
+    if: ${{ !cancelled() }}
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Generate GitHub Stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=false&bg_color=0D1117&title_color=00BFA5&icon_color=00BFA5&text_color=C9D1D9
+          path: github-stats.svg
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
+          fail_on_error: true
+
+      - name: Generate Most Used Languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=00BFA5&text_color=C9D1D9
+          path: github-top-langs.svg
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
+          fail_on_error: true
+
+      - name: Commit generated stats SVGs
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update GitHub stats SVGs [skip ci]"
+          file_pattern: "github-stats.svg github-top-langs.svg"

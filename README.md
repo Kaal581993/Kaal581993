@@ -82,12 +82,12 @@ kaal@workstation:~$ ./init_session.sh --target=portfolio
 ### 📊 GitHub Stats and Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kaal581993&show_icons=true&theme=tokyonight&hide_border=false&bg_color=0D1117&title_color=00BFA5&icon_color=00BFA5&text_color=C9D1D9" alt="GitHub Stats" height="175" />
+  <img src="./github-stats.svg" alt="GitHub Stats" height="175" />
   <img src="https://streak-stats.demolab.com?user=Kaal581993&theme=tokyonight&hide_border=true&background=0D1117&ring=00BFA5&fire=00BFA5&currStreakNum=00BFA5&sideNums=00BFA5&currStreakLabel=00BFA5&sideLabels=00BFA5&dates=8B949E" alt="GitHub Streak" height="175" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaal581993&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=00BFA5&text_color=C9D1D9" alt="Most Used Languages" />
+  <img src="./github-top-langs.svg" alt="Most Used Languages" />
 </p>
 
 <p align="center">
