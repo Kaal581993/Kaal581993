@@ -641,11 +641,12 @@
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s59.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s59.end+0.12s"/>
     </circle>
-    <circle cx="735" cy="63" r="6" fill="#40c463">
-      <set attributeName="fill" to="#40c463" begin="cycle.begin"/>
+    <circle cx="735" cy="63" r="6" fill="#216e39">
+      <set attributeName="fill" to="#216e39" begin="cycle.begin"/>
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s60.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s60.end+0.12s"/>
     </circle>
+    <circle cx="735" cy="77" r="6" fill="#ebedf0"/>
 
   <!-- bullets -->
   
